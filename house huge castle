@@ -33,10 +33,8 @@ return {
         timestamp = 1768679938,
         savedByUserId = 8478321097,
         totalValue = 110331,
-    },
-}
-return {
-    furniture = {
+   },
+      furniture = {
         ["f-1651"] = {
             hash = 2,
             was_free = false,
