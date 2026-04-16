@@ -1,4 +1,4 @@
-return {
+{
     house = {
         house_pos = Vector3.new(-12000,4000,3000),
         unique = "house_{e93b33d4-181b-45c0-8f7d-c5f0d96db570}",
